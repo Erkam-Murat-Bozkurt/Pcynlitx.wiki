@@ -6,5 +6,6 @@ Pcynlitx project has a dedicated web page on https://www.pcynlitx.tech.
 
 You can find many comprehensive documents, code examples and scientific explanations about the pcynlitx project on the web site. A brief introduction about the programmable meta-programming system has been given on the below link.
 
-http://www.pcynlitx.tech/a-brief-introduction
+[A breif introduction to the technology](http://www.pcynlitx.tech/a-brief-introduction)
+
 
